@@ -1,0 +1,1633 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- CUSTOMIZE: Page Title & Meta Description -->
+    <title>Rafael Islam | College Student, Physics Curious, Chess, Badminton &amp; Cinema</title>
+    <meta name="description" content="Personal portfolio of Rafael Islam, a sixteen-year-old college student drawn to physics and scientific reason, grounded in wholehearted faith, and active in chess, badminton, sprinting, novels, and cinema.">
+
+    <!-- Google Fonts: Plus Jakarta Sans, Space Grotesk & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Crisp Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Configuration with Rich Chocolate, Espresso, Caramel & Cream Tokens -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['Space Grotesk', 'monospace'],
+                    },
+                    colors: {
+                        espressoDark: '#0D0806',
+                        darkCacao: '#170F0B',
+                        roastedMocha: '#241711',
+                        caramelGlow: '#d97706',
+                        warmToffee: '#f59e0b',
+                        cocoaCream: '#fde68a',
+                        milkChocolate: '#b45309',
+                    },
+                    animation: {
+                        'blob': 'blob 12s infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                        'float-delayed': 'float 6s ease-in-out 2.5s infinite',
+                    },
+                    keyframes: {
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(28px, -36px) scale(1.07)' },
+                            '66%': { transform: 'translate(-22px, 24px) scale(0.94)' },
+                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* CSS Custom Properties for Rich Chocolate Glassmorphic Theme */
+        :root {
+            --bg-espresso-dark: #0d0806;
+            --bg-dark-cacao: #170f0b;
+            --accent-caramel: #d97706;
+            --accent-toffee: #f59e0b;
+            --accent-cream: #fde68a;
+            --accent-mocha: #92400e;
+            --glass-border: rgba(245, 158, 11, 0.16);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0D0806;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #3e2519;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #d97706;
+        }
+
+        /* Glassmorphism Utility Classes */
+        .glass-nav {
+            background: rgba(13, 8, 6, 0.85);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-bottom: 1px solid rgba(245, 158, 11, 0.14);
+        }
+
+        .glass-card {
+            background: linear-gradient(145deg, rgba(38, 24, 17, 0.85) 0%, rgba(22, 14, 10, 0.75) 100%);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(245, 158, 11, 0.15);
+            box-shadow: 0 12px 36px 0 rgba(4, 2, 1, 0.55);
+        }
+
+        .glass-card-hover {
+            transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .glass-card-hover:hover {
+            transform: translateY(-6px);
+            border-color: rgba(245, 158, 11, 0.5);
+            box-shadow: 0 18px 42px -10px rgba(217, 119, 6, 0.25), 0 0 24px rgba(253, 230, 138, 0.12);
+        }
+
+        /* Dark Cacao - Caramel - Warm Cream Gradient Text */
+        .text-gradient-choco {
+            background: linear-gradient(135deg, #fde68a 0%, #f59e0b 45%, #d97706 78%, #fef3c7 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Glowing Animated Chocolate Swirl Border Ring */
+        .portrait-ring {
+            background: conic-gradient(from 0deg, #92400e, #d97706, #fde68a, #b45309, #92400e);
+            animation: spinRing 10s linear infinite;
+        }
+
+        @keyframes spinRing {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Typing Cursor Blink */
+        .typing-cursor::after {
+            content: '|';
+            color: #f59e0b;
+            animation: blink 0.85s infinite;
+            margin-left: 3px;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+
+        /* Subtle Chocolate Grid Background Pattern */
+        .bg-choco-grid {
+            background-size: 46px 46px;
+            background-image:
+                linear-gradient(to right, rgba(245, 158, 11, 0.04) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(217, 119, 6, 0.035) 1px, transparent 1px);
+        }
+
+        /* Scroll Reveal Animation States */
+        .reveal {
+            opacity: 0;
+            transform: translateY(26px);
+            transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-espressoDark text-amber-50/90 font-sans antialiased selection:bg-amber-500/30 selection:text-amber-100 overflow-x-hidden relative">
+
+    <!-- Ambient Chocolate & Caramel Glow Orbs -->
+    <div class="fixed inset-0 z-0 pointer-events-none overflow-hidden">
+        <div class="absolute top-[-10%] left-[-8%] w-[26rem] h-[26rem] bg-amber-600/15 rounded-full blur-[125px] animate-blob"></div>
+        <div class="absolute top-[22%] right-[-8%] w-[28rem] h-[28rem] bg-orange-800/20 rounded-full blur-[130px] animate-blob" style="animation-delay: 2.5s;"></div>
+        <div class="absolute bottom-[-8%] left-[24%] w-[30rem] h-[30rem] bg-yellow-500/10 rounded-full blur-[135px] animate-blob" style="animation-delay: 5s;"></div>
+        <div class="absolute top-[62%] right-[18%] w-80 h-80 bg-amber-400/10 rounded-full blur-[120px] animate-blob" style="animation-delay: 7s;"></div>
+        <div class="absolute inset-0 bg-choco-grid opacity-90"></div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- STICKY GLASSMOPHIC NAVIGATION BAR                                     -->
+    <!-- ===================================================================== -->
+    <header id="navbar" class="fixed top-0 inset-x-0 z-40 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-18 sm:h-20">
+                <!-- Brand Logo with Monogram / Optional Portrait -->
+                <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="relative w-10 h-10 rounded-xl p-0.5 bg-gradient-to-tr from-amber-600 via-amber-400 to-amber-200 shadow-lg shadow-amber-700/25 group-hover:scale-105 transition-transform overflow-hidden">
+                        <img
+                            id="navbar-profile-img"
+                            src=""
+                            alt="Rafael Islam"
+                            class="hidden w-full h-full object-cover object-top rounded-[10px]"
+                            onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden'); this.nextElementSibling.classList.add('flex');"
+                        >
+                        <div class="w-full h-full rounded-[10px] bg-espressoDark flex items-center justify-center text-amber-300 font-display font-extrabold text-xs">
+                            RI
+                        </div>
+                    </div>
+                    <span class="font-display font-bold text-xl tracking-tight text-white">
+                        Rafael<span class="text-amber-400">.Islam</span>
+                    </span>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-1 lg:space-x-2" aria-label="Primary Navigation">
+                    <a href="#home" class="nav-link px-4 py-2 rounded-xl text-sm font-medium text-amber-100/80 hover:text-white hover:bg-amber-500/10 transition-colors">Home</a>
+                    <a href="#about" class="nav-link px-4 py-2 rounded-xl text-sm font-medium text-amber-100/80 hover:text-white hover:bg-amber-500/10 transition-colors">About</a>
+                    <a href="#pursuits" class="nav-link px-4 py-2 rounded-xl text-sm font-medium text-amber-100/80 hover:text-white hover:bg-amber-500/10 transition-colors">Pursuits</a>
+                    <a href="#gallery" class="nav-link px-4 py-2 rounded-xl text-sm font-medium text-amber-100/80 hover:text-white hover:bg-amber-500/10 transition-colors">Reflections</a>
+                    <a href="#journey" class="nav-link px-4 py-2 rounded-xl text-sm font-medium text-amber-100/80 hover:text-white hover:bg-amber-500/10 transition-colors">Journey</a>
+                    <a href="#contact" class="nav-link px-4 py-2 rounded-xl text-sm font-medium text-amber-100/80 hover:text-white hover:bg-amber-500/10 transition-colors">Contact</a>
+                </nav>
+
+                <!-- Desktop CTA Button -->
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="#contact" class="px-5 py-2.5 rounded-xl text-sm font-semibold text-espressoDark bg-gradient-to-r from-amber-400 via-amber-500 to-amber-200 hover:brightness-110 shadow-lg shadow-amber-600/25 transition-all duration-300 transform hover:-translate-y-0.5">
+                        Get In Touch
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle Navigation Menu" class="p-3 rounded-xl text-amber-100 hover:text-white hover:bg-amber-500/15 focus:outline-none focus:ring-2 focus:ring-amber-400 transition-colors">
+                        <i id="menu-icon" class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Slide-Down Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-darkCacao/95 backdrop-blur-xl border-b border-amber-500/15 px-4 pt-2 pb-6 space-y-2 shadow-2xl">
+            <a href="#home" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-amber-100 hover:text-amber-300 hover:bg-amber-500/10 transition-colors">Home</a>
+            <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-amber-100 hover:text-amber-300 hover:bg-amber-500/10 transition-colors">About</a>
+            <a href="#pursuits" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-amber-100 hover:text-amber-300 hover:bg-amber-500/10 transition-colors">Pursuits</a>
+            <a href="#gallery" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-amber-100 hover:text-amber-300 hover:bg-amber-500/10 transition-colors">Reflections</a>
+            <a href="#journey" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-amber-100 hover:text-amber-300 hover:bg-amber-500/10 transition-colors">Journey</a>
+            <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-amber-100 hover:text-amber-300 hover:bg-amber-500/10 transition-colors">Contact</a>
+            <div class="pt-3">
+                <a href="#contact" class="mobile-nav-link block w-full text-center px-5 py-3.5 rounded-xl text-base font-semibold text-espressoDark bg-gradient-to-r from-amber-400 via-amber-500 to-amber-200 shadow-lg">
+                    Get In Touch
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="relative z-10">
+
+        <!-- ===================================================================== -->
+        <!-- 1. HERO SECTION                                                       -->
+        <!-- ===================================================================== -->
+        <section id="home" class="min-h-screen flex items-center pt-28 pb-20 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-7xl mx-auto w-full">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+                    <!-- Left Hero Copy -->
+                    <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                        <!-- Animated Status Badge -->
+                        <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass-card border border-amber-400/35 text-xs sm:text-sm font-mono font-semibold text-amber-200 shadow-sm">
+                            <span class="relative flex h-2.5 w-2.5">
+                                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
+                                <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-amber-400"></span>
+                            </span>
+                            <i class="fa-solid fa-atom text-amber-300"></i>
+                            <span>Age 16 • College Student • Thirst for Understanding</span>
+                        </div>
+
+                        <!-- Large Gradient Display Name -->
+                        <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.12]">
+                            Rafael <span class="text-gradient-choco">Islam</span>
+                        </h1>
+
+                        <!-- Animated Typing Role Line -->
+                        <div class="text-lg sm:text-xl lg:text-2xl font-medium text-amber-100/90 min-h-[2.5rem] flex items-center justify-center lg:justify-start">
+                            <span class="text-amber-400 font-mono mr-2.5">&gt;</span>
+                            <span id="typing-text" class="font-mono text-amber-200 typing-cursor"></span>
+                        </div>
+
+                        <!-- Full Personal Introduction Quote -->
+                        <blockquote class="glass-card rounded-2xl p-5 sm:p-6 border-l-4 border-l-amber-400 text-left max-w-2xl mx-auto lg:mx-0">
+                            <p class="text-base sm:text-lg text-amber-50/95 leading-relaxed italic">
+                                "My name is Rafael Islam, and at sixteen, I am a college student whose ambition stems less from competing with others than from satisfying a deep, restless thirst for understanding. Drawn to physics, I naturally look for logical explanations and test ideas through scientific reason, even as I embrace my religion with wholehearted, unquestioning faith. My leisure hours balance intellectual focus and physical drive, whether I am sharpening my mind over a chessboard, competing in badminton or sprinting, or losing myself in novels and cinema."
+                            </p>
+                        </blockquote>
+
+                        <!-- Dual CTA Buttons -->
+                        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                            <a href="#gallery" class="w-full sm:w-auto px-8 py-4 rounded-2xl font-semibold text-espressoDark bg-gradient-to-r from-amber-400 via-amber-500 to-amber-200 hover:brightness-110 shadow-xl shadow-amber-600/25 transition-all duration-300 transform hover:-translate-y-1 flex items-center justify-center gap-2.5">
+                                <span>Explore My Pursuits</span>
+                                <i class="fa-solid fa-arrow-right text-sm"></i>
+                            </a>
+                            <a href="#contact" class="w-full sm:w-auto px-8 py-4 rounded-2xl font-semibold text-amber-100 glass-card hover:bg-amber-500/10 hover:text-white border border-amber-400/25 hover:border-amber-400/55 transition-all duration-300 transform hover:-translate-y-1 flex items-center justify-center gap-2.5">
+                                <i class="fa-regular fa-paper-plane text-amber-300"></i>
+                                <span>Get in Touch</span>
+                            </a>
+                        </div>
+
+                        <!-- Core Focus Strip -->
+                        <div class="pt-3 flex flex-wrap items-center justify-center lg:justify-start gap-4 text-xs sm:text-sm font-mono text-amber-200/70">
+                            <span class="flex items-center gap-1.5">
+                                <i class="fa-solid fa-magnet text-amber-400"></i>
+                                Physics &amp; Scientific Reason
+                            </span>
+                            <span class="text-amber-600/40">•</span>
+                            <span class="flex items-center gap-1.5">
+                                <i class="fa-solid fa-chess-knight text-amber-300"></i>
+                                Chess, Badminton, Sprinting, Novels &amp; Cinema
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Right Hero: Chocolate Glassmorphic Monogram & Photo Frame -->
+                    <div class="lg:col-span-5 flex justify-center">
+                        <div class="relative w-72 sm:w-80 lg:w-[23rem] animate-float">
+                            <!-- Outer Warm Caramel & Cacao Glow -->
+                            <div class="absolute -inset-4 rounded-[2.25rem] bg-gradient-to-tr from-amber-600 via-amber-400 to-amber-200 opacity-25 blur-2xl"></div>
+
+                            <!-- Portrait Card Frame -->
+                            <div class="relative rounded-[2rem] p-1.5 overflow-hidden shadow-2xl">
+                                <!-- Animated Conic Chocolate Ring -->
+                                <div class="portrait-ring absolute inset-[-40%]"></div>
+
+                                <!-- Inner Card Container -->
+                                <div class="relative rounded-[1.7rem] bg-darkCacao overflow-hidden border-2 border-espressoDark aspect-[4/4.4] group flex flex-col justify-between">
+                                    <!-- Optional Uploaded Portrait Image -->
+                                    <img
+                                        id="hero-portrait-img"
+                                        src=""
+                                        alt="Portrait of Rafael Islam"
+                                        class="hidden w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
+                                        onerror="this.style.display='none'; document.getElementById('portrait-fallback').classList.remove('hidden'); document.getElementById('portrait-fallback').classList.add('flex');"
+                                    >
+
+                                    <!-- Chocolate & Caramel Emblem Card (Default View) -->
+                                    <div id="portrait-fallback" class="w-full h-full bg-gradient-to-br from-roastedMocha via-darkCacao to-espressoDark flex flex-col items-center justify-center text-center p-6 relative">
+                                        <div class="w-28 h-28 rounded-3xl bg-gradient-to-tr from-amber-600/25 via-amber-400/20 to-amber-200/15 border border-amber-300/40 flex flex-col items-center justify-center mb-4 shadow-inner">
+                                            <i class="fa-solid fa-chess-king text-amber-300 text-lg mb-1"></i>
+                                            <span class="font-display font-extrabold text-3xl text-gradient-choco tracking-tight">RI</span>
+                                        </div>
+                                        <p class="font-display font-bold text-white text-xl">Rafael Islam</p>
+                                        <p class="text-xs font-mono text-amber-300 mt-1">Age 16 • College Student</p>
+                                        <p class="text-[11px] text-amber-100/70 mt-2 max-w-[14.5rem]">
+                                            Driven by curiosity in physics, wholehearted faith, and balanced leisure.
+                                        </p>
+                                    </div>
+
+                                    <!-- Hidden File Input & Interactive "Add Photo" Button for Instant Preview -->
+                                    <input type="file" id="photo-upload-input" accept="image/*" class="hidden" aria-label="Upload profile photo">
+                                    <button
+                                        type="button"
+                                        id="change-photo-btn"
+                                        title="Add or preview a profile photo locally"
+                                        class="absolute top-3.5 right-3.5 z-20 px-3 py-1.5 rounded-xl bg-espressoDark/85 hover:bg-espressoDark backdrop-blur-md border border-amber-400/25 hover:border-amber-400/70 text-[11px] font-mono font-medium text-amber-100 hover:text-amber-300 flex items-center gap-1.5 shadow-lg transition-all"
+                                    >
+                                        <i class="fa-solid fa-camera text-amber-400"></i>
+                                        <span>Add Photo</span>
+                                    </button>
+
+                                    <!-- Inner Bottom Nameplate Pill -->
+                                    <div class="absolute bottom-3.5 left-3.5 right-3.5 flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-espressoDark/85 backdrop-blur-md border border-amber-400/20">
+                                        <div>
+                                            <p class="text-xs font-display font-bold text-white leading-tight">Rafael Islam</p>
+                                            <p class="text-[10px] font-mono text-amber-300">Physics • Faith • Athletics</p>
+                                        </div>
+                                        <span class="w-2.5 h-2.5 rounded-full bg-amber-400 shadow-[0_0_10px_#f59e0b]"></span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Floating Glass Badge 1: Age 16 College Student -->
+                            <div class="hidden sm:flex items-center gap-2.5 px-4 py-2.5 rounded-2xl glass-card border border-amber-400/35 shadow-xl absolute -top-4 -left-6 animate-float">
+                                <span class="w-8 h-8 rounded-xl bg-amber-400/20 text-amber-300 flex items-center justify-center text-sm">
+                                    <i class="fa-solid fa-graduation-cap"></i>
+                                </span>
+                                <div>
+                                    <p class="text-xs font-mono font-bold text-amber-200 leading-none">Age 16 • College</p>
+                                    <p class="text-[10px] text-amber-100/65 mt-0.5">Thirst to Understand</p>
+                                </div>
+                            </div>
+
+                            <!-- Floating Glass Badge 2: Physics & Reason -->
+                            <div class="hidden sm:flex items-center gap-2.5 px-4 py-2.5 rounded-2xl glass-card border border-amber-300/35 shadow-xl absolute top-1/2 -right-8 -translate-y-1/2 animate-float-delayed">
+                                <span class="w-8 h-8 rounded-xl bg-amber-500/20 text-amber-300 flex items-center justify-center text-sm">
+                                    <i class="fa-solid fa-atom"></i>
+                                </span>
+                                <div>
+                                    <p class="text-xs font-mono font-bold text-amber-200 leading-none">Physics &amp; Logic</p>
+                                    <p class="text-[10px] text-amber-100/65 mt-0.5">Scientific Inquiry</p>
+                                </div>
+                            </div>
+
+                            <!-- Floating Glass Badge 3: Wholehearted Faith -->
+                            <div class="hidden sm:flex items-center gap-2.5 px-4 py-2.5 rounded-2xl glass-card border border-amber-500/35 shadow-xl absolute -bottom-4 -left-4 animate-float">
+                                <span class="w-8 h-8 rounded-xl bg-amber-600/25 text-amber-200 flex items-center justify-center text-sm">
+                                    <i class="fa-solid fa-moon"></i>
+                                </span>
+                                <div>
+                                    <p class="text-xs font-mono font-bold text-amber-200 leading-none">Wholehearted Faith</p>
+                                    <p class="text-[10px] text-amber-100/65 mt-0.5">Grounded &amp; Devoted</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 2. ABOUT & PHILOSOPHY BENTO GRID                                      -->
+        <!-- ===================================================================== -->
+        <section id="about" class="py-24 px-4 sm:px-6 lg:px-8 relative">
+            <div class="max-w-7xl mx-auto">
+
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                    <span class="text-xs font-mono uppercase tracking-widest text-amber-300 bg-amber-500/15 border border-amber-400/30 px-3.5 py-1.5 rounded-full">
+                        01. About &amp; Philosophy
+                    </span>
+                    <h2 class="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
+                        Restless Curiosity &amp; <span class="text-gradient-choco">Wholehearted Faith</span>
+                    </h2>
+                </div>
+
+                <!-- Bento Grid Layout -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 reveal">
+
+                    <!-- Main Narrative Card with 4 Core Pillars -->
+                    <div class="lg:col-span-7 glass-card rounded-3xl p-8 sm:p-10 flex flex-col justify-between space-y-6">
+                        <div class="space-y-4">
+                            <h3 class="font-display text-2xl font-bold text-white flex items-center gap-3">
+                                <span class="w-9 h-9 rounded-xl bg-gradient-to-tr from-amber-500 to-amber-200 flex items-center justify-center text-espressoDark text-sm">
+                                    <i class="fa-solid fa-compass"></i>
+                                </span>
+                                Understanding Over Rivalry
+                            </h3>
+                            <p class="text-amber-50/90 leading-relaxed">
+                                I am <strong class="text-white">Rafael Islam</strong>, a sixteen-year-old college student driven less by competing with others than by a deep, restless thirst for understanding. Drawn to <strong class="text-amber-300">physics</strong>, I look for logical explanations and test ideas through scientific reason, while embracing my religion with <strong class="text-amber-200">wholehearted, unquestioning faith</strong> and balancing my leisure between <strong class="text-amber-300">chess</strong>, <strong class="text-amber-200">badminton or sprinting</strong>, and <strong class="text-amber-100">novels and cinema</strong>.
+                            </p>
+                        </div>
+
+                        <!-- Four Core Pillars Grid -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2">
+                            <div class="p-4 rounded-2xl bg-amber-500/5 border border-amber-400/20">
+                                <p class="text-xs font-mono text-amber-300 font-semibold flex items-center gap-2">
+                                    <i class="fa-solid fa-atom"></i> Physics &amp; Reason
+                                </p>
+                                <p class="text-xs text-amber-100/70 mt-1">Seeking logical explanations and testing ideas through scientific reason.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-amber-500/5 border border-amber-300/20">
+                                <p class="text-xs font-mono text-amber-200 font-semibold flex items-center gap-2">
+                                    <i class="fa-solid fa-moon"></i> Wholehearted Faith
+                                </p>
+                                <p class="text-xs text-amber-100/70 mt-1">Embracing religious devotion with sincere, unquestioning trust.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-amber-500/5 border border-amber-500/20">
+                                <p class="text-xs font-mono text-amber-300 font-semibold flex items-center gap-2">
+                                    <i class="fa-solid fa-chess-board"></i> Mind &amp; Motion
+                                </p>
+                                <p class="text-xs text-amber-100/70 mt-1">Sharpening strategy over chess and building speed in badminton and sprinting.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-amber-500/5 border border-amber-200/20">
+                                <p class="text-xs font-mono text-amber-100 font-semibold flex items-center gap-2">
+                                    <i class="fa-solid fa-film"></i> Novels &amp; Cinema
+                                </p>
+                                <p class="text-xs text-amber-100/70 mt-1">Losing myself in thoughtful books and evocative cinematic stories.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: 4 Interactive Stat Cards -->
+                    <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-6">
+
+                        <!-- Stat Card 1: Age 16 -->
+                        <div class="glass-card glass-card-hover rounded-3xl p-6 flex flex-col justify-between cursor-pointer group" onclick="highlightStat(this)">
+                            <div class="flex items-center justify-between">
+                                <div class="w-12 h-12 rounded-2xl bg-amber-400/15 text-amber-300 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                                    <i class="fa-solid fa-user-graduate"></i>
+                                </div>
+                                <span class="text-xs font-mono text-amber-300 bg-amber-400/10 px-2.5 py-1 rounded-lg">Age</span>
+                            </div>
+                            <div class="mt-6">
+                                <div class="font-display text-3xl sm:text-4xl font-extrabold text-amber-300 counter" data-target="16" data-decimals="0">0</div>
+                                <p class="text-sm text-amber-100/70 mt-1">Sixteen-Year-Old College Student</p>
+                            </div>
+                        </div>
+
+                        <!-- Stat Card 2: 5 Leisure Crafts -->
+                        <div class="glass-card glass-card-hover rounded-3xl p-6 flex flex-col justify-between cursor-pointer group" onclick="highlightStat(this)">
+                            <div class="flex items-center justify-between">
+                                <div class="w-12 h-12 rounded-2xl bg-amber-500/15 text-amber-200 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                                    <i class="fa-solid fa-layer-group"></i>
+                                </div>
+                                <span class="text-xs font-mono text-amber-200 bg-amber-500/10 px-2.5 py-1 rounded-lg">Leisure</span>
+                            </div>
+                            <div class="mt-6">
+                                <div class="font-display text-3xl sm:text-4xl font-extrabold text-white counter" data-target="5" data-decimals="0">0</div>
+                                <p class="text-sm text-amber-100/70 mt-1">Chess, Badminton, Sprint, Novels &amp; Film</p>
+                            </div>
+                        </div>
+
+                        <!-- Stat Card 3: Core Drive -->
+                        <div class="glass-card glass-card-hover rounded-3xl p-6 flex flex-col justify-between cursor-pointer group" onclick="highlightStat(this)">
+                            <div class="flex items-center justify-between">
+                                <div class="w-12 h-12 rounded-2xl bg-amber-300/15 text-amber-200 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                                    <i class="fa-solid fa-lightbulb"></i>
+                                </div>
+                                <span class="text-xs font-mono text-amber-200 bg-amber-300/10 px-2.5 py-1 rounded-lg">Ambition</span>
+                            </div>
+                            <div class="mt-6">
+                                <div class="font-display text-2xl sm:text-3xl font-extrabold text-white">Truth</div>
+                                <p class="text-sm text-amber-100/70 mt-1">Restless Thirst for Understanding</p>
+                            </div>
+                        </div>
+
+                        <!-- Stat Card 4: Foundation -->
+                        <div class="glass-card glass-card-hover rounded-3xl p-6 flex flex-col justify-between cursor-pointer group" onclick="highlightStat(this)">
+                            <div class="flex items-center justify-between">
+                                <div class="w-12 h-12 rounded-2xl bg-amber-600/20 text-amber-300 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                                    <i class="fa-solid fa-scale-balanced"></i>
+                                </div>
+                                <span class="text-xs font-mono text-amber-300 bg-amber-600/15 px-2.5 py-1 rounded-lg">Harmony</span>
+                            </div>
+                            <div class="mt-6">
+                                <div class="font-display text-2xl sm:text-3xl font-extrabold text-white">2-Fold</div>
+                                <p class="text-sm text-amber-100/70 mt-1">Scientific Reason &amp; Devoted Faith</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 3. PURSUITS & BALANCE (INTERACTIVE TABS + PROGRESS BARS)              -->
+        <!-- ===================================================================== -->
+        <section id="pursuits" class="py-24 px-4 sm:px-6 lg:px-8 relative">
+            <div class="max-w-7xl mx-auto">
+
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-10 reveal">
+                    <span class="text-xs font-mono uppercase tracking-widest text-amber-300 bg-amber-500/15 border border-amber-400/30 px-3.5 py-1.5 rounded-full">
+                        02. Mind, Faith &amp; Leisure
+                    </span>
+                    <h2 class="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
+                        Scientific Reason &amp; <span class="text-gradient-choco">Balanced Leisure</span>
+                    </h2>
+                    <p class="mt-4 text-amber-100/75 text-base sm:text-lg">
+                        Explore <strong class="text-white">Physics &amp; Inquiry</strong> alongside <strong class="text-white">Athletics, Chess &amp; Stories</strong>.
+                    </p>
+                </div>
+
+                <!-- Interactive Category Tabs -->
+                <div class="flex flex-wrap items-center justify-center gap-3 mb-12 reveal" role="tablist" aria-label="Pursuits Category Tabs">
+                    <button type="button" data-pursuit-tab="all" class="pursuit-tab active px-5 py-2.5 rounded-xl text-sm font-semibold bg-gradient-to-r from-amber-400 via-amber-500 to-amber-200 text-espressoDark shadow-lg shadow-amber-600/20 transition-all">
+                        All Pursuits
+                    </button>
+                    <button type="button" data-pursuit-tab="physics-faith" class="pursuit-tab px-5 py-2.5 rounded-xl text-sm font-semibold glass-card text-amber-100 hover:text-white hover:border-amber-400/45 transition-all">
+                        Physics &amp; Faith
+                    </button>
+                    <button type="button" data-pursuit-tab="leisure-crafts" class="pursuit-tab px-5 py-2.5 rounded-xl text-sm font-semibold glass-card text-amber-100 hover:text-white hover:border-amber-300/45 transition-all">
+                        Chess, Sports &amp; Stories
+                    </button>
+                </div>
+
+                <!-- Two Categorized Progress Cards -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 reveal">
+
+                    <!-- Card 1: Physics & Inquiry -->
+                    <div id="panel-physics-faith" class="pursuit-panel glass-card glass-card-hover rounded-3xl p-7 sm:p-9 space-y-6">
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-500/25 to-amber-300/10 border border-amber-400/35 flex items-center justify-center text-amber-300 text-2xl shrink-0">
+                                <i class="fa-solid fa-atom"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-mono uppercase tracking-wider text-amber-300">Pillar 01</span>
+                                <h3 class="font-display text-2xl font-bold text-white">Physics &amp; Inquiry</h3>
+                            </div>
+                        </div>
+
+                        <p class="text-sm text-amber-100/75 leading-relaxed">
+                            Driven by a restless desire to understand how physical systems work, test ideas logically, and keep faith wholehearted and steady.
+                        </p>
+
+                        <div class="space-y-5 pt-2">
+                            <div>
+                                <div class="flex justify-between items-center text-sm font-medium mb-2">
+                                    <span class="text-amber-50 flex items-center gap-2">
+                                        <i class="fa-solid fa-magnet text-amber-400 text-xs"></i> Physics &amp; Logical Reasoning
+                                    </span>
+                                    <span class="font-mono text-xs text-amber-300">96%</span>
+                                </div>
+                                <div class="w-full h-2.5 rounded-full bg-white/5 overflow-hidden border border-white/5">
+                                    <div class="h-full rounded-full bg-gradient-to-r from-amber-500 to-amber-200 transition-all duration-1000" style="width: 96%;"></div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between items-center text-sm font-medium mb-2">
+                                    <span class="text-amber-50 flex items-center gap-2">
+                                        <i class="fa-solid fa-flask text-amber-300 text-xs"></i> Testing Ideas Through Reason
+                                    </span>
+                                    <span class="font-mono text-xs text-amber-200">93%</span>
+                                </div>
+                                <div class="w-full h-2.5 rounded-full bg-white/5 overflow-hidden border border-white/5">
+                                    <div class="h-full rounded-full bg-gradient-to-r from-amber-600 to-amber-400 transition-all duration-1000" style="width: 93%;"></div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between items-center text-sm font-medium mb-2">
+                                    <span class="text-amber-50 flex items-center gap-2">
+                                        <i class="fa-solid fa-moon text-amber-200 text-xs"></i> Wholehearted Faith &amp; Grounding
+                                    </span>
+                                    <span class="font-mono text-xs text-amber-100">98%</span>
+                                </div>
+                                <div class="w-full h-2.5 rounded-full bg-white/5 overflow-hidden border border-white/5">
+                                    <div class="h-full rounded-full bg-gradient-to-r from-amber-400 via-amber-300 to-amber-100 transition-all duration-1000" style="width: 98%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Chess, Athletics & Storytelling -->
+                    <div id="panel-leisure-crafts" class="pursuit-panel glass-card glass-card-hover rounded-3xl p-7 sm:p-9 space-y-6">
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-400/25 to-amber-600/15 border border-amber-300/35 flex items-center justify-center text-amber-200 text-2xl shrink-0">
+                                <i class="fa-solid fa-chess-knight"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-mono uppercase tracking-wider text-amber-200">Pillar 02</span>
+                                <h3 class="font-display text-2xl font-bold text-white">Chess, Sports &amp; Stories</h3>
+                            </div>
+                        </div>
+
+                        <p class="text-sm text-amber-100/75 leading-relaxed">
+                            Leisure hours bring together calculated chessboard tactics, fast-paced badminton and sprinting, and immersive novels and cinema.
+                        </p>
+
+                        <div class="space-y-5 pt-2">
+                            <div>
+                                <div class="flex justify-between items-center text-sm font-medium mb-2">
+                                    <span class="text-amber-50 flex items-center gap-2">
+                                        <i class="fa-solid fa-chess-board text-amber-400 text-xs"></i> Chess Strategy &amp; Foresight
+                                    </span>
+                                    <span class="font-mono text-xs text-amber-300">92%</span>
+                                </div>
+                                <div class="w-full h-2.5 rounded-full bg-white/5 overflow-hidden border border-white/5">
+                                    <div class="h-full rounded-full bg-gradient-to-r from-amber-500 to-amber-300 transition-all duration-1000" style="width: 92%;"></div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between items-center text-sm font-medium mb-2">
+                                    <span class="text-amber-50 flex items-center gap-2">
+                                        <i class="fa-solid fa-person-running text-amber-300 text-xs"></i> Badminton &amp; Sprinting Drive
+                                    </span>
+                                    <span class="font-mono text-xs text-amber-200">94%</span>
+                                </div>
+                                <div class="w-full h-2.5 rounded-full bg-white/5 overflow-hidden border border-white/5">
+                                    <div class="h-full rounded-full bg-gradient-to-r from-amber-400 to-amber-200 transition-all duration-1000" style="width: 94%;"></div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between items-center text-sm font-medium mb-2">
+                                    <span class="text-amber-50 flex items-center gap-2">
+                                        <i class="fa-solid fa-book-open text-amber-200 text-xs"></i> Novels &amp; Cinema Immersion
+                                    </span>
+                                    <span class="font-mono text-xs text-amber-100">95%</span>
+                                </div>
+                                <div class="w-full h-2.5 rounded-full bg-white/5 overflow-hidden border border-white/5">
+                                    <div class="h-full rounded-full bg-gradient-to-r from-amber-600 via-amber-400 to-amber-200 transition-all duration-1000" style="width: 95%;"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Quick Leisure Chips -->
+                        <div class="pt-3 border-t border-amber-400/15 grid grid-cols-3 gap-3 text-center">
+                            <div class="p-3 rounded-2xl bg-amber-500/5 border border-amber-400/15">
+                                <p class="text-xs font-mono text-amber-300 font-semibold">Chess</p>
+                                <p class="text-[11px] text-amber-100/65 mt-0.5">Tactical calm</p>
+                            </div>
+                            <div class="p-3 rounded-2xl bg-amber-500/5 border border-amber-400/15">
+                                <p class="text-xs font-mono text-amber-200 font-semibold">Court &amp; Track</p>
+                                <p class="text-[11px] text-amber-100/65 mt-0.5">Badminton &amp; sprint</p>
+                            </div>
+                            <div class="p-3 rounded-2xl bg-amber-500/5 border border-amber-400/15">
+                                <p class="text-xs font-mono text-amber-100 font-semibold">Books &amp; Film</p>
+                                <p class="text-[11px] text-amber-100/65 mt-0.5">Novels &amp; cinema</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 4. REFLECTIONS & INTERESTS SHOWCASE (FILTERABLE + MODAL DETAILS)      -->
+        <!-- ===================================================================== -->
+        <section id="gallery" class="py-24 px-4 sm:px-6 lg:px-8 relative">
+            <div class="max-w-7xl mx-auto">
+
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+                    <span class="text-xs font-mono uppercase tracking-widest text-amber-200 bg-amber-500/15 border border-amber-400/30 px-3.5 py-1.5 rounded-full">
+                        03. Reflections &amp; Interests
+                    </span>
+                    <h2 class="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
+                        Scientific Reason, Sports &amp; <span class="text-gradient-choco">Stories</span>
+                    </h2>
+                    <p class="mt-4 text-amber-100/75 text-base sm:text-lg">
+                        Filter across <strong class="text-white">Physics</strong>, <strong class="text-white">Sports &amp; Chess</strong>, and <strong class="text-white">Novels &amp; Cinema</strong>, and click any card for deeper reflections.
+                    </p>
+                </div>
+
+                <!-- Interactive Category Filter Tabs -->
+                <div class="flex flex-wrap items-center justify-center gap-3 mb-12 reveal" role="tablist" aria-label="Reflections Category Filters">
+                    <button type="button" data-filter="all" class="filter-btn active px-5 py-2.5 rounded-xl text-sm font-semibold bg-gradient-to-r from-amber-400 via-amber-500 to-amber-200 text-espressoDark shadow-lg shadow-amber-600/20 transition-all">
+                        All
+                    </button>
+                    <button type="button" data-filter="physics" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold glass-card text-amber-100 hover:text-white hover:border-amber-400/45 transition-all">
+                        Physics
+                    </button>
+                    <button type="button" data-filter="sports-chess" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold glass-card text-amber-100 hover:text-white hover:border-amber-300/45 transition-all">
+                        Sports &amp; Chess
+                    </button>
+                    <button type="button" data-filter="novels-cinema" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold glass-card text-amber-100 hover:text-white hover:border-amber-200/45 transition-all">
+                        Novels &amp; Cinema
+                    </button>
+                </div>
+
+                <!-- Reflections Grid (Populated dynamically via JS) -->
+                <div id="reflections-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8 reveal">
+                    <!-- Cards injected via JavaScript -->
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 5. JOURNEY TIMELINE                                                   -->
+        <!-- ===================================================================== -->
+        <section id="journey" class="py-24 px-4 sm:px-6 lg:px-8 relative">
+            <div class="max-w-5xl mx-auto">
+
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                    <span class="text-xs font-mono uppercase tracking-widest text-amber-300 bg-amber-500/15 border border-amber-400/30 px-3.5 py-1.5 rounded-full">
+                        04. Mind &amp; Spirit Journey
+                    </span>
+                    <h2 class="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
+                        How I Think, Believe &amp; <span class="text-gradient-choco">Unwind</span>
+                    </h2>
+                </div>
+
+                <!-- Vertical Timeline (4 Milestones) -->
+                <div class="relative border-l-2 border-amber-500/25 ml-4 sm:ml-6 space-y-10 reveal">
+
+                    <!-- Milestone 1: Thirst for Understanding -->
+                    <div class="relative pl-8 sm:pl-12 group">
+                        <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-espressoDark border-4 border-amber-400 group-hover:scale-125 transition-transform shadow-[0_0_16px_rgba(245,158,11,0.8)]"></span>
+                        <div class="glass-card glass-card-hover rounded-3xl p-6 sm:p-7">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2.5">
+                                <div>
+                                    <span class="text-xs font-mono text-amber-300 uppercase tracking-wider">Stage 01 • Inner Drive</span>
+                                    <h3 class="font-display text-xl font-bold text-white mt-0.5">Ambition Rooted in Understanding</h3>
+                                </div>
+                                <span class="self-start sm:self-center px-3.5 py-1.5 rounded-xl bg-amber-400/15 border border-amber-400/30 text-xs font-mono font-semibold text-amber-200">
+                                    Age 16 • College
+                                </span>
+                            </div>
+                            <p class="text-amber-100/75 text-sm leading-relaxed">
+                                Measuring growth not by rivalry with others, but by satisfying a deep, restless thirst to genuinely understand how things work.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 2: Physics & Scientific Reason -->
+                    <div class="relative pl-8 sm:pl-12 group">
+                        <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-espressoDark border-4 border-amber-300 group-hover:scale-125 transition-transform shadow-[0_0_16px_rgba(253,230,138,0.8)]"></span>
+                        <div class="glass-card glass-card-hover rounded-3xl p-6 sm:p-7">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2.5">
+                                <div>
+                                    <span class="text-xs font-mono text-amber-200 uppercase tracking-wider">Stage 02 • Analytical Lens</span>
+                                    <h3 class="font-display text-xl font-bold text-white mt-0.5">Drawn to Physics &amp; Scientific Reason</h3>
+                                </div>
+                                <span class="self-start sm:self-center px-3.5 py-1.5 rounded-xl bg-amber-300/15 border border-amber-300/30 text-xs font-mono font-semibold text-amber-100">
+                                    Physics &amp; Logic
+                                </span>
+                            </div>
+                            <p class="text-amber-100/75 text-sm leading-relaxed">
+                                Looking naturally for logical explanations and testing ideas carefully through scientific reason and structured inquiry.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 3: Wholehearted Faith -->
+                    <div class="relative pl-8 sm:pl-12 group">
+                        <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-espressoDark border-4 border-amber-500 group-hover:scale-125 transition-transform shadow-[0_0_16px_rgba(217,119,6,0.75)]"></span>
+                        <div class="glass-card glass-card-hover rounded-3xl p-6 sm:p-7">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2.5">
+                                <div>
+                                    <span class="text-xs font-mono text-amber-300 uppercase tracking-wider">Stage 03 • Spiritual Anchor</span>
+                                    <h3 class="font-display text-xl font-bold text-white mt-0.5">Embracing Religion with Wholehearted Faith</h3>
+                                </div>
+                                <span class="self-start sm:self-center px-3.5 py-1.5 rounded-xl bg-amber-500/15 border border-amber-400/30 text-xs font-mono font-semibold text-amber-200">
+                                    Devoted Faith
+                                </span>
+                            </div>
+                            <p class="text-amber-100/75 text-sm leading-relaxed">
+                                Holding fast to my religion with wholehearted, unquestioning faith that anchors my values and keeps my spirit centered.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 4: Leisure Across Chess, Sports, Novels & Cinema -->
+                    <div class="relative pl-8 sm:pl-12 group">
+                        <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-espressoDark border-4 border-amber-200 group-hover:scale-125 transition-transform shadow-[0_0_16px_rgba(254,243,199,0.75)]"></span>
+                        <div class="glass-card glass-card-hover rounded-3xl p-6 sm:p-7">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2.5">
+                                <div>
+                                    <span class="text-xs font-mono text-amber-200 uppercase tracking-wider">Stage 04 • Everyday Balance</span>
+                                    <h3 class="font-display text-xl font-bold text-white mt-0.5">Chess, Badminton, Sprinting, Novels &amp; Cinema</h3>
+                                </div>
+                                <span class="self-start sm:self-center px-3.5 py-1.5 rounded-xl bg-amber-200/15 border border-amber-200/30 text-xs font-mono font-semibold text-amber-100">
+                                    Mind &amp; Motion
+                                </span>
+                            </div>
+                            <p class="text-amber-100/75 text-sm leading-relaxed">
+                                Balancing sharp chessboard focus and athletic energy in badminton and sprinting with quiet hours inside novels and cinema.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 6. INTERACTIVE CONTACT & CONNECT SECTION                              -->
+        <!-- ===================================================================== -->
+        <section id="contact" class="py-24 px-4 sm:px-6 lg:px-8 relative">
+            <div class="max-w-7xl mx-auto">
+
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                    <span class="text-xs font-mono uppercase tracking-widest text-amber-300 bg-amber-500/15 border border-amber-400/30 px-3.5 py-1.5 rounded-full">
+                        05. Contact &amp; Connect
+                    </span>
+                    <h2 class="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
+                        Start a Thoughtful <span class="text-gradient-choco">Conversation</span>
+                    </h2>
+                    <p class="mt-4 text-amber-100/75 text-base sm:text-lg">
+                        Reach out to discuss physics questions, chess games, badminton or sprinting, or favorite novels and films.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 reveal">
+
+                    <!-- Left Column: Info Cards & One-Click Copy -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <div class="glass-card rounded-3xl p-8 space-y-6 h-full flex flex-col justify-between">
+                            <div class="space-y-6">
+                                <div class="flex items-center justify-between gap-2 flex-wrap">
+                                    <h3 class="font-display text-2xl font-bold text-white">Rafael Islam</h3>
+                                    <span class="px-3 py-1 rounded-full bg-amber-400/15 border border-amber-400/30 text-xs font-mono text-amber-200 flex items-center gap-1.5">
+                                        <i class="fa-solid fa-graduation-cap text-amber-300"></i>
+                                        Age 16 • College
+                                    </span>
+                                </div>
+
+                                <p class="text-amber-100/75 text-sm leading-relaxed">
+                                    Curious about physics and scientific reason, grounded in wholehearted faith, and active across chess, athletics, novels, and cinema.
+                                </p>
+
+                                <!-- Quick-Copy Email Card -->
+                                <div class="p-4 rounded-2xl bg-amber-500/5 border border-amber-400/15 flex items-center justify-between gap-3">
+                                    <div class="flex items-center gap-3.5 overflow-hidden">
+                                        <div class="w-11 h-11 rounded-xl bg-amber-400/15 text-amber-300 flex items-center justify-center shrink-0">
+                                            <i class="fa-solid fa-envelope"></i>
+                                        </div>
+                                        <div class="truncate">
+                                            <p class="text-xs text-amber-100/65">Email Address</p>
+                                            <!-- CUSTOMIZE: Replace with Rafael's actual email address -->
+                                            <p id="email-address" class="text-sm font-semibold text-white truncate">rafael.islam@example.com</p>
+                                        </div>
+                                    </div>
+                                    <button type="button" onclick="copyText('email-address', 'copy-email-text')" aria-label="Copy Email Address" class="px-3.5 py-2 rounded-xl bg-amber-400/15 hover:bg-amber-400/25 text-amber-200 text-xs font-semibold transition-colors shrink-0 flex items-center gap-1.5">
+                                        <i class="fa-regular fa-copy"></i>
+                                        <span id="copy-email-text">Copy</span>
+                                    </button>
+                                </div>
+
+                                <!-- Quick-Copy Handle Card -->
+                                <div class="p-4 rounded-2xl bg-amber-500/5 border border-amber-400/15 flex items-center justify-between gap-3">
+                                    <div class="flex items-center gap-3.5 overflow-hidden">
+                                        <div class="w-11 h-11 rounded-xl bg-amber-500/15 text-amber-200 flex items-center justify-center shrink-0">
+                                            <i class="fa-solid fa-at"></i>
+                                        </div>
+                                        <div class="truncate">
+                                            <p class="text-xs text-amber-100/65">Handle</p>
+                                            <p id="social-handle" class="text-sm font-semibold text-white truncate">@rafaelislam.physics</p>
+                                        </div>
+                                    </div>
+                                    <button type="button" onclick="copyText('social-handle', 'copy-handle-text')" aria-label="Copy Handle" class="px-3.5 py-2 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 text-xs font-semibold transition-colors shrink-0 flex items-center gap-1.5">
+                                        <i class="fa-regular fa-copy"></i>
+                                        <span id="copy-handle-text">Copy</span>
+                                    </button>
+                                </div>
+
+                                <!-- Core Interests Summary Card -->
+                                <div class="p-4 rounded-2xl bg-amber-500/5 border border-amber-400/15 flex items-center gap-3.5">
+                                    <div class="w-11 h-11 rounded-xl bg-amber-300/15 text-amber-200 flex items-center justify-center shrink-0">
+                                        <i class="fa-solid fa-atom"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-xs text-amber-100/65">Focus &amp; Leisure</p>
+                                        <p class="text-sm font-semibold text-white">Physics • Chess • Badminton &amp; Sprinting • Novels &amp; Cinema</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Social Links -->
+                            <div class="pt-6 border-t border-amber-400/15">
+                                <p class="text-xs font-mono uppercase tracking-wider text-amber-100/65 mb-4">Social &amp; Reading Links</p>
+                                <!-- CUSTOMIZE: Update href URLs below with Rafael's social profile links -->
+                                <div class="flex items-center gap-3">
+                                    <a href="https://goodreads.com" target="_blank" rel="noopener noreferrer" aria-label="Goodreads" class="w-11 h-11 rounded-xl glass-card hover:border-amber-400/55 hover:text-amber-300 flex items-center justify-center text-amber-100/80 transition-all">
+                                        <i class="fa-brands fa-goodreads-g text-lg"></i>
+                                    </a>
+                                    <a href="https://letterboxd.com" target="_blank" rel="noopener noreferrer" aria-label="Letterboxd" class="w-11 h-11 rounded-xl glass-card hover:border-amber-300/55 hover:text-amber-200 flex items-center justify-center text-amber-100/80 transition-all">
+                                        <i class="fa-solid fa-film text-lg"></i>
+                                    </a>
+                                    <a href="https://chess.com" target="_blank" rel="noopener noreferrer" aria-label="Chess" class="w-11 h-11 rounded-xl glass-card hover:border-amber-200/55 hover:text-amber-100 flex items-center justify-center text-amber-100/80 transition-all">
+                                        <i class="fa-solid fa-chess-knight text-lg"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Interactive Message Form -->
+                    <div class="lg:col-span-7">
+                        <form id="contact-form" class="glass-card rounded-3xl p-8 sm:p-10 space-y-6" novalidate>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <!-- Name Input -->
+                                <div>
+                                    <label for="name" class="block text-sm font-medium text-amber-100 mb-2">Your Name *</label>
+                                    <input type="text" id="name" name="name" required placeholder="Enter your name" class="w-full px-4 py-3.5 rounded-xl bg-espressoDark/85 border border-amber-400/20 text-white placeholder-amber-100/35 focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 transition-colors">
+                                </div>
+                                <!-- Email Input -->
+                                <div>
+                                    <label for="email" class="block text-sm font-medium text-amber-100 mb-2">Email Address *</label>
+                                    <input type="email" id="email" name="email" required placeholder="you@example.com" class="w-full px-4 py-3.5 rounded-xl bg-espressoDark/85 border border-amber-400/20 text-white placeholder-amber-100/35 focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 transition-colors">
+                                </div>
+                            </div>
+
+                            <!-- Topic Select -->
+                            <div>
+                                <label for="subject" class="block text-sm font-medium text-amber-100 mb-2">Topic</label>
+                                <select id="subject" name="subject" class="w-full px-4 py-3.5 rounded-xl bg-espressoDark/85 border border-amber-400/20 text-white focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 transition-colors">
+                                    <option value="Physics & Scientific Reason">Physics &amp; Scientific Reason</option>
+                                    <option value="Chess, Badminton & Sprinting">Chess, Badminton &amp; Sprinting</option>
+                                    <option value="Novels & Cinema">Novels &amp; Cinema</option>
+                                    <option value="General Hello">General Hello</option>
+                                </select>
+                            </div>
+
+                            <!-- Message Textarea -->
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-amber-100 mb-2">Message *</label>
+                                <textarea id="message" name="message" rows="4" required placeholder="Write a message for Rafael..." class="w-full px-4 py-3.5 rounded-xl bg-espressoDark/85 border border-amber-400/20 text-white placeholder-amber-100/35 focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 transition-colors resize-none"></textarea>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <div class="pt-2">
+                                <button type="submit" id="submit-btn" class="w-full py-4 px-8 rounded-2xl font-semibold text-espressoDark bg-gradient-to-r from-amber-400 via-amber-500 to-amber-200 hover:brightness-110 shadow-lg shadow-amber-600/25 transition-all duration-300 flex items-center justify-center gap-2.5">
+                                    <span>Send Message</span>
+                                    <i class="fa-solid fa-paper-plane text-sm"></i>
+                                </button>
+                            </div>
+
+                            <!-- Instant Toast Feedback Box -->
+                            <div id="form-feedback" class="hidden rounded-2xl p-4 text-sm font-medium flex items-center gap-3" role="status" aria-live="polite"></div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- FOOTER                                                                -->
+    <!-- ===================================================================== -->
+    <footer class="relative z-10 border-t border-amber-400/15 bg-espressoDark/90 backdrop-blur-lg py-10 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-amber-500 via-amber-400 to-amber-200 flex items-center justify-center text-espressoDark font-display font-extrabold text-xs">
+                    RI
+                </div>
+                <span class="text-sm text-amber-100/70">
+                    © <span id="current-year"></span> <strong class="text-white">Rafael Islam</strong> • Age 16 • Physics, Faith &amp; Leisure
+                </span>
+            </div>
+
+            <a href="#home" class="px-4 py-2 rounded-xl glass-card hover:border-amber-400/45 text-xs font-medium text-amber-100 hover:text-amber-300 transition-colors flex items-center gap-2">
+                <span>Back to Top</span>
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- REFLECTION DETAIL MODAL                                               -->
+    <!-- ===================================================================== -->
+    <div id="reflection-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-espressoDark/85 backdrop-blur-md transition-opacity duration-300" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="glass-card border border-amber-400/25 rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl relative">
+
+            <!-- Close Button -->
+            <button type="button" id="close-modal-btn" aria-label="Close Details Modal" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-espressoDark/85 border border-amber-400/25 text-amber-100 hover:text-white hover:border-amber-400 flex items-center justify-center transition-colors">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <!-- Modal Banner Visual with Custom Chocolate SVG Artwork -->
+            <div id="modal-banner" class="relative h-48 sm:h-56 w-full overflow-hidden flex items-end p-6 sm:p-8 border-b border-amber-400/15">
+                <div id="modal-artwork" class="absolute inset-0 pointer-events-none"></div>
+                <span id="modal-category" class="relative z-10 px-3.5 py-1 rounded-full text-xs font-mono font-semibold border backdrop-blur-md"></span>
+            </div>
+
+            <!-- Modal Content -->
+            <div class="p-6 sm:p-8 space-y-6">
+                <div>
+                    <h3 id="modal-title" class="font-display text-2xl sm:text-3xl font-bold text-white"></h3>
+                    <p id="modal-description" class="mt-3 text-amber-100/85 text-sm sm:text-base leading-relaxed"></p>
+                </div>
+
+                <!-- Key Takeaways List -->
+                <div class="bg-amber-500/5 rounded-2xl p-5 border border-amber-400/15">
+                    <h4 class="text-xs font-mono uppercase tracking-wider text-amber-300 mb-3">Key Reflections</h4>
+                    <ul id="modal-highlights" class="space-y-2.5 text-sm text-amber-100/85"></ul>
+                </div>
+
+                <!-- Tags -->
+                <div>
+                    <h4 class="text-xs font-mono uppercase tracking-wider text-amber-100/65 mb-2.5">Themes</h4>
+                    <div id="modal-tags" class="flex flex-wrap gap-2"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- INTERACTIVE JAVASCRIPT                                                -->
+    <!-- ===================================================================== -->
+    <script>
+        /**
+         * Reflections & Interests Data Array
+         * Categories: 'physics', 'sports-chess', 'novels-cinema'
+         */
+        const reflectionsData = [
+            {
+                id: 1,
+                title: "Physics, Scientific Reason & Faith",
+                category: "physics",
+                categoryLabel: "Physics",
+                accentColor: "caramel",
+                shortDesc: "Looking for logical explanations and testing ideas through scientific reason alongside wholehearted, unquestioning faith.",
+                fullDesc: "At sixteen, my ambition is shaped by a desire to understand rather than compete. Being drawn to physics means asking why phenomena behave the way they do and testing ideas through reason, while holding my religious faith wholeheartedly without inner conflict.",
+                tags: ["Physics", "Scientific Reason", "Wholehearted Faith", "Understanding"],
+                takeaways: [
+                    "Seeking clear logical explanations behind natural phenomena",
+                    "Testing hypotheses thoughtfully through reason and curiosity",
+                    "Keeping religious faith wholehearted and unwavering"
+                ],
+                svgArtwork: `
+                    <svg class="w-full h-full" viewBox="0 0 600 220" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="gradChocoPhysics" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#451a03" />
+                                <stop offset="55%" stop-color="#170f0b" />
+                                <stop offset="100%" stop-color="#78350f" />
+                            </linearGradient>
+                        </defs>
+                        <rect width="600" height="220" fill="url(#gradChocoPhysics)" />
+                        <ellipse cx="475" cy="105" rx="95" ry="34" transform="rotate(-22 475 105)" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="2" fill="none" />
+                        <ellipse cx="475" cy="105" rx="95" ry="34" transform="rotate(28 475 105)" stroke="#fde68a" stroke-opacity="0.35" stroke-width="2" fill="none" />
+                        <circle cx="475" cy="105" r="10" fill="#fde68a" fill-opacity="0.7" />
+                        <path d="M55 165 Q185 85 315 145 T565 110" stroke="#fbbf24" stroke-opacity="0.35" stroke-width="2.5" fill="none" />
+                    </svg>
+                `
+            },
+            {
+                id: 2,
+                title: "Chessboard Strategy & Athletic Drive",
+                category: "sports-chess",
+                categoryLabel: "Sports & Chess",
+                accentColor: "toffee",
+                shortDesc: "Sharpening my mind over a chessboard while channeling energy into badminton and sprinting.",
+                fullDesc: "My leisure hours thrive on contrast: quiet calculation over a chessboard where every move carries consequence, paired with burst speed in sprinting and quick reflexes in badminton.",
+                tags: ["Chess", "Badminton", "Sprinting", "Mental & Physical Drive"],
+                takeaways: [
+                    "Planning ahead and evaluating positions on the chessboard",
+                    "Building speed, agility, and focus in badminton and sprinting",
+                    "Balancing calm strategic thought with physical exertion"
+                ],
+                svgArtwork: `
+                    <svg class="w-full h-full" viewBox="0 0 600 220" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="gradChocoSports" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#3b1808" />
+                                <stop offset="55%" stop-color="#170f0b" />
+                                <stop offset="100%" stop-color="#5c280c" />
+                            </linearGradient>
+                        </defs>
+                        <rect width="600" height="220" fill="url(#gradChocoSports)" />
+                        <g opacity="0.25" fill="#fde68a">
+                            <rect x="400" y="36" width="36" height="36" rx="4" />
+                            <rect x="472" y="36" width="36" height="36" rx="4" />
+                            <rect x="436" y="72" width="36" height="36" rx="4" />
+                            <rect x="508" y="72" width="36" height="36" rx="4" />
+                            <rect x="400" y="108" width="36" height="36" rx="4" />
+                            <rect x="472" y="108" width="36" height="36" rx="4" />
+                        </g>
+                        <path d="M40 160 L540 60" stroke="#f59e0b" stroke-opacity="0.4" stroke-width="2.5" stroke-dasharray="8 8" />
+                    </svg>
+                `
+            },
+            {
+                id: 3,
+                title: "Novels & Cinema Immersion",
+                category: "novels-cinema",
+                categoryLabel: "Novels & Cinema",
+                accentColor: "cream",
+                shortDesc: "Losing myself in rich novels and thoughtful cinema that expand perspective and quiet the mind.",
+                fullDesc: "Reading novels and watching cinema open windows into human motives, atmospheric worlds, and memorable stories—offering deep immersion after hours of study and sport.",
+                tags: ["Novels", "Cinema", "Storytelling", "Perspective"],
+                takeaways: [
+                    "Exploring layered characters and themes across novels and films",
+                    "Appreciating pacing, atmosphere, and narrative craft",
+                    "Unwinding through stories that stay memorable long after"
+                ],
+                svgArtwork: `
+                    <svg class="w-full h-full" viewBox="0 0 600 220" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="gradChocoCinema" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#4a220c" />
+                                <stop offset="55%" stop-color="#170f0b" />
+                                <stop offset="100%" stop-color="#6b3212" />
+                            </linearGradient>
+                        </defs>
+                        <rect width="600" height="220" fill="url(#gradChocoCinema)" />
+                        <rect x="385" y="42" width="165" height="112" rx="14" fill="#0d0806" fill-opacity="0.65" stroke="#fde68a" stroke-opacity="0.35" stroke-width="2" />
+                        <polygon points="455,76 455,120 492,98" fill="#fbbf24" fill-opacity="0.55" />
+                        <circle cx="130" cy="75" r="4" fill="#fde68a" fill-opacity="0.6" />
+                        <circle cx="235" cy="135" r="3" fill="#f59e0b" fill-opacity="0.65" />
+                    </svg>
+                `
+            },
+            {
+                id: 4,
+                title: "College Curiosity Without Rivalry",
+                category: "physics",
+                categoryLabel: "Physics",
+                accentColor: "mocha",
+                shortDesc: "Learning as a sixteen-year-old college student guided by genuine wonder rather than comparison.",
+                fullDesc: "In college, curiosity becomes most rewarding when learning is driven by genuine fascination with ideas and principles rather than competing against peers.",
+                tags: ["College Life", "Curiosity", "Independent Learning", "Growth"],
+                takeaways: [
+                    "Focusing on deep comprehension rather than scoreboard comparison",
+                    "Asking honest questions until concepts make logical sense",
+                    "Cultivating steady self-discipline in college studies"
+                ],
+                svgArtwork: `
+                    <svg class="w-full h-full" viewBox="0 0 600 220" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="gradChocoCollege" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#361608" />
+                                <stop offset="55%" stop-color="#170f0b" />
+                                <stop offset="100%" stop-color="#4d210b" />
+                            </linearGradient>
+                        </defs>
+                        <rect width="600" height="220" fill="url(#gradChocoCollege)" />
+                        <text x="36" y="78" fill="#fbbf24" fill-opacity="0.18" font-family="Space Grotesk, monospace" font-weight="700" font-size="52">REASON</text>
+                        <circle cx="485" cy="95" r="66" fill="#fde68a" fill-opacity="0.09" stroke="#fde68a" stroke-opacity="0.3" stroke-width="2" />
+                        <path d="M25 182 Q185 145 345 175 T590 155" stroke="#f59e0b" stroke-opacity="0.35" stroke-width="2" fill="none" />
+                    </svg>
+                `
+            }
+        ];
+
+        // =========================================================================
+        // 1. ANIMATED TYPING ROLE CYCLE
+        // =========================================================================
+        const roles = [
+            "Sixteen-Year-Old College Student",
+            "Drawn to Physics & Scientific Reason",
+            "Grounded in Wholehearted Faith",
+            "Chess, Badminton, Sprinting, Novels & Cinema"
+        ];
+        let roleIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        const typingElement = document.getElementById("typing-text");
+
+        function typeRoleLoop() {
+            if (!typingElement) return;
+            const currentRole = roles[roleIndex];
+
+            if (isDeleting) {
+                typingElement.textContent = currentRole.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typingElement.textContent = currentRole.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            let typingSpeed = isDeleting ? 35 : 65;
+
+            if (!isDeleting && charIndex === currentRole.length) {
+                typingSpeed = 2200;
+                isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                roleIndex = (roleIndex + 1) % roles.length;
+                typingSpeed = 350;
+            }
+
+            setTimeout(typeRoleLoop, typingSpeed);
+        }
+
+        // =========================================================================
+        // 2. MOBILE MENU TOGGLE
+        // =========================================================================
+        const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+        const menuIcon = document.getElementById("menu-icon");
+        const mobileNavLinks = document.querySelectorAll(".mobile-nav-link");
+
+        function toggleMobileMenu() {
+            const isHidden = mobileMenu.classList.contains("hidden");
+            if (isHidden) {
+                mobileMenu.classList.remove("hidden");
+                mobileMenuBtn.setAttribute("aria-expanded", "true");
+                menuIcon.classList.remove("fa-bars");
+                menuIcon.classList.add("fa-xmark");
+            } else {
+                mobileMenu.classList.add("hidden");
+                mobileMenuBtn.setAttribute("aria-expanded", "false");
+                menuIcon.classList.remove("fa-xmark");
+                menuIcon.classList.add("fa-bars");
+            }
+        }
+
+        mobileMenuBtn.addEventListener("click", toggleMobileMenu);
+        mobileNavLinks.forEach(link => {
+            link.addEventListener("click", () => {
+                if (!mobileMenu.classList.contains("hidden")) {
+                    toggleMobileMenu();
+                }
+            });
+        });
+
+        // =========================================================================
+        // 3. FILTERABLE REFLECTIONS & PURSUITS + MODAL DETAILS
+        // =========================================================================
+        const reflectionsGrid = document.getElementById("reflections-grid");
+        const filterButtons = document.querySelectorAll(".filter-btn");
+        const pursuitTabs = document.querySelectorAll(".pursuit-tab");
+        const pursuitPanels = document.querySelectorAll(".pursuit-panel");
+        const reflectionModal = document.getElementById("reflection-modal");
+        const closeModalBtn = document.getElementById("close-modal-btn");
+
+        // Returns warm chocolate-palette Tailwind classes for each reflection card
+        function getAccentStyles(accent) {
+            switch (accent) {
+                case "toffee":
+                    return {
+                        badge: "bg-amber-500/15 text-amber-200 border-amber-400/35",
+                        link: "text-amber-300 group-hover:text-amber-200"
+                    };
+                case "cream":
+                    return {
+                        badge: "bg-amber-200/15 text-amber-100 border-amber-200/35",
+                        link: "text-amber-200 group-hover:text-amber-100"
+                    };
+                case "mocha":
+                    return {
+                        badge: "bg-amber-600/20 text-amber-200 border-amber-500/35",
+                        link: "text-amber-300 group-hover:text-amber-200"
+                    };
+                case "caramel":
+                default:
+                    return {
+                        badge: "bg-amber-400/15 text-amber-200 border-amber-400/35",
+                        link: "text-amber-300 group-hover:text-amber-200"
+                    };
+            }
+        }
+
+        // Renders reflection cards filtered by category ('all', 'physics', 'sports-chess', 'novels-cinema')
+        function renderReflections(filter = "all") {
+            if (!reflectionsGrid) return;
+
+            const filteredItems = filter === "all"
+                ? reflectionsData
+                : reflectionsData.filter(item => item.category === filter);
+
+            reflectionsGrid.innerHTML = "";
+
+            filteredItems.forEach(item => {
+                const styles = getAccentStyles(item.accentColor);
+                const card = document.createElement("article");
+                card.className = "glass-card glass-card-hover rounded-3xl overflow-hidden flex flex-col justify-between cursor-pointer group";
+                card.setAttribute("role", "button");
+                card.setAttribute("tabindex", "0");
+                card.setAttribute("aria-label", `View details for ${item.title}`);
+
+                const tagsHtml = item.tags.map(tag =>
+                    `<span class="px-2.5 py-1 rounded-lg bg-amber-500/10 border border-amber-400/15 text-[11px] font-mono text-amber-100/85">${tag}</span>`
+                ).join("");
+
+                card.innerHTML = `
+                    <div>
+                        <div class="relative h-44 w-full overflow-hidden border-b border-amber-400/15">
+                            <div class="w-full h-full transition-transform duration-500 group-hover:scale-105">
+                                ${item.svgArtwork}
+                            </div>
+                            <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-mono font-semibold border backdrop-blur-md ${styles.badge}">
+                                ${item.categoryLabel}
+                            </span>
+                        </div>
+                        <div class="p-6 sm:p-7 space-y-3">
+                            <h3 class="font-display text-xl sm:text-2xl font-bold text-white group-hover:text-amber-300 transition-colors">
+                                ${item.title}
+                            </h3>
+                            <p class="text-sm text-amber-100/75 leading-relaxed">
+                                ${item.shortDesc}
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 sm:px-7 pb-6 sm:pb-7 pt-2 space-y-4">
+                        <div class="flex flex-wrap gap-2">
+                            ${tagsHtml}
+                        </div>
+                        <div class="pt-3 border-t border-amber-400/15 flex items-center justify-between text-xs font-mono font-semibold ${styles.link}">
+                            <span>Read Full Reflection</span>
+                            <i class="fa-solid fa-arrow-right transition-transform duration-300 group-hover:translate-x-1"></i>
+                        </div>
+                    </div>
+                `;
+
+                card.addEventListener("click", () => openReflectionModal(item));
+                card.addEventListener("keydown", (e) => {
+                    if (e.key === "Enter" || e.key === " ") {
+                        e.preventDefault();
+                        openReflectionModal(item);
+                    }
+                });
+
+                reflectionsGrid.appendChild(card);
+            });
+        }
+
+        // Bind category filter buttons
+        filterButtons.forEach(btn => {
+            btn.addEventListener("click", () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove("active", "bg-gradient-to-r", "from-amber-400", "via-amber-500", "to-amber-200", "text-espressoDark", "shadow-lg", "shadow-amber-600/20");
+                    b.classList.add("glass-card", "text-amber-100");
+                });
+
+                btn.classList.remove("glass-card", "text-amber-100");
+                btn.classList.add("active", "bg-gradient-to-r", "from-amber-400", "via-amber-500", "to-amber-200", "text-espressoDark", "shadow-lg", "shadow-amber-600/20");
+
+                const selectedFilter = btn.getAttribute("data-filter") || "all";
+                renderReflections(selectedFilter);
+            });
+        });
+
+        // Interactive Category Tabs for Pursuits
+        pursuitTabs.forEach(tab => {
+            tab.addEventListener("click", () => {
+                pursuitTabs.forEach(t => {
+                    t.classList.remove("active", "bg-gradient-to-r", "from-amber-400", "via-amber-500", "to-amber-200", "text-espressoDark", "shadow-lg", "shadow-amber-600/20");
+                    t.classList.add("glass-card", "text-amber-100");
+                });
+
+                tab.classList.remove("glass-card", "text-amber-100");
+                tab.classList.add("active", "bg-gradient-to-r", "from-amber-400", "via-amber-500", "to-amber-200", "text-espressoDark", "shadow-lg", "shadow-amber-600/20");
+
+                const selectedTab = tab.getAttribute("data-pursuit-tab");
+                pursuitPanels.forEach(panel => {
+                    if (selectedTab === "all") {
+                        panel.classList.remove("hidden");
+                        panel.parentElement.classList.remove("lg:grid-cols-1", "max-w-3xl", "mx-auto");
+                        panel.parentElement.classList.add("lg:grid-cols-2");
+                    } else if (panel.id === `panel-${selectedTab}`) {
+                        panel.classList.remove("hidden");
+                        panel.parentElement.classList.remove("lg:grid-cols-2");
+                        panel.parentElement.classList.add("lg:grid-cols-1", "max-w-3xl", "mx-auto");
+                    } else {
+                        panel.classList.add("hidden");
+                    }
+                });
+            });
+        });
+
+        // Open Modal
+        function openReflectionModal(item) {
+            const styles = getAccentStyles(item.accentColor);
+            const categoryEl = document.getElementById("modal-category");
+            categoryEl.className = `relative z-10 px-3.5 py-1 rounded-full text-xs font-mono font-semibold border backdrop-blur-md ${styles.badge}`;
+            categoryEl.textContent = item.categoryLabel;
+
+            document.getElementById("modal-artwork").innerHTML = item.svgArtwork;
+            document.getElementById("modal-title").textContent = item.title;
+            document.getElementById("modal-description").textContent = item.fullDesc;
+
+            const takeawaysList = document.getElementById("modal-highlights");
+            takeawaysList.innerHTML = item.takeaways.map(point =>
+                `<li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amber-400 mt-1 text-xs"></i><span>${point}</span></li>`
+            ).join("");
+
+            const tagsContainer = document.getElementById("modal-tags");
+            tagsContainer.innerHTML = item.tags.map(tag =>
+                `<span class="px-3 py-1 rounded-lg bg-amber-400/15 border border-amber-400/30 text-xs font-mono text-amber-200">${tag}</span>`
+            ).join("");
+
+            reflectionModal.classList.remove("hidden");
+            reflectionModal.classList.add("flex");
+            document.body.style.overflow = "hidden";
+        }
+
+        // Close Modal
+        function closeReflectionModal() {
+            reflectionModal.classList.add("hidden");
+            reflectionModal.classList.remove("flex");
+            document.body.style.overflow = "";
+        }
+
+        closeModalBtn.addEventListener("click", closeReflectionModal);
+        reflectionModal.addEventListener("click", (e) => {
+            if (e.target === reflectionModal) closeReflectionModal();
+        });
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape" && !reflectionModal.classList.contains("hidden")) {
+                closeReflectionModal();
+            }
+        });
+
+        // =========================================================================
+        // 4. SCROLL-REVEAL & ANIMATED STAT COUNTERS
+        // =========================================================================
+        const revealElements = document.querySelectorAll(".reveal");
+        let countersStarted = false;
+
+        function animateCounters() {
+            const counters = document.querySelectorAll(".counter");
+            counters.forEach(counter => {
+                const target = parseFloat(counter.getAttribute("data-target"));
+                const decimals = parseInt(counter.getAttribute("data-decimals") || "0", 10);
+                const duration = 1400;
+                const stepTime = 20;
+                const steps = duration / stepTime;
+                const increment = target / steps;
+                let current = 0;
+
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        counter.textContent = target.toFixed(decimals);
+                        clearInterval(timer);
+                    } else {
+                        counter.textContent = current.toFixed(decimals);
+                    }
+                }, stepTime);
+            });
+        }
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("active");
+                    if (entry.target.closest("#about") && !countersStarted) {
+                        countersStarted = true;
+                        animateCounters();
+                    }
+                }
+            });
+        }, { threshold: 0.12 });
+
+        revealElements.forEach(el => observer.observe(el));
+
+        function highlightStat(card) {
+            card.classList.add("ring-2", "ring-amber-400");
+            setTimeout(() => {
+                card.classList.remove("ring-2", "ring-amber-400");
+            }, 600);
+        }
+
+        // =========================================================================
+        // 5. ONE-CLICK COPY & INTERACTIVE CONTACT FORM
+        // =========================================================================
+        function copyText(elementId, btnTextId) {
+            const textToCopy = document.getElementById(elementId).textContent;
+            const btnText = document.getElementById(btnTextId);
+
+            const tempInput = document.createElement("textarea");
+            tempInput.value = textToCopy;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand("copy");
+                btnText.textContent = "Copied!";
+                setTimeout(() => {
+                    btnText.textContent = "Copy";
+                }, 2200);
+            } catch (err) {
+                btnText.textContent = "Failed";
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        const contactForm = document.getElementById("contact-form");
+        const formFeedback = document.getElementById("form-feedback");
+        const submitBtn = document.getElementById("submit-btn");
+
+        contactForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const message = document.getElementById("message").value.trim();
+
+            if (!name || !email || !message) {
+                showFormMessage("Please fill out your name, email, and message before sending.", "error");
+                return;
+            }
+
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = `<i class="fa-solid fa-circle-notch fa-spin"></i> <span>Sending Message...</span>`;
+
+            setTimeout(() => {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = `<span>Send Message</span> <i class="fa-solid fa-paper-plane text-sm"></i>`;
+                contactForm.reset();
+                showFormMessage(`Thank you, ${name}! Your message for Rafael has been sent. He'll reply to ${email} soon.`, "success");
+            }, 900);
+        });
+
+        function showFormMessage(text, type) {
+            formFeedback.classList.remove("hidden", "bg-amber-500/15", "border-amber-400/30", "text-amber-200", "bg-red-600/20", "border-red-500/35", "text-red-200");
+
+            if (type === "success") {
+                formFeedback.classList.add("bg-amber-500/15", "border", "border-amber-400/30", "text-amber-200");
+                formFeedback.innerHTML = `<i class="fa-solid fa-circle-check text-lg"></i><span>${text}</span>`;
+            } else {
+                formFeedback.classList.add("bg-red-600/20", "border", "border-red-500/35", "text-red-200");
+                formFeedback.innerHTML = `<i class="fa-solid fa-circle-exclamation text-lg"></i><span>${text}</span>`;
+            }
+        }
+
+        // =========================================================================
+        // 6. OPTIONAL PHOTO PREVIEWER, ACTIVE NAV & INITIALIZATION ON LOAD
+        // =========================================================================
+        const changePhotoBtn = document.getElementById("change-photo-btn");
+        const photoUploadInput = document.getElementById("photo-upload-input");
+        const heroPortraitImg = document.getElementById("hero-portrait-img");
+        const portraitFallback = document.getElementById("portrait-fallback");
+
+        if (changePhotoBtn && photoUploadInput && heroPortraitImg) {
+            changePhotoBtn.addEventListener("click", () => {
+                photoUploadInput.click();
+            });
+
+            photoUploadInput.addEventListener("change", (e) => {
+                const file = e.target.files && e.target.files[0];
+                if (!file) return;
+
+                const reader = new FileReader();
+                reader.onload = (event) => {
+                    heroPortraitImg.src = event.target.result;
+                    heroPortraitImg.classList.remove("hidden");
+                    if (portraitFallback) {
+                        portraitFallback.classList.add("hidden");
+                        portraitFallback.classList.remove("flex");
+                    }
+                    const navThumb = document.getElementById("navbar-profile-img");
+                    if (navThumb) {
+                        navThumb.src = event.target.result;
+                        navThumb.classList.remove("hidden");
+                        if (navThumb.nextElementSibling) {
+                            navThumb.nextElementSibling.classList.add("hidden");
+                            navThumb.nextElementSibling.classList.remove("flex");
+                        }
+                    }
+                };
+                reader.readAsDataURL(file);
+            });
+        }
+
+        const sections = document.querySelectorAll("section[id]");
+        const navLinks = document.querySelectorAll(".nav-link");
+
+        window.addEventListener("scroll", () => {
+            let currentId = "";
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 140;
+                if (window.scrollY >= sectionTop) {
+                    currentId = section.getAttribute("id");
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove("text-amber-300", "bg-amber-500/15");
+                if (link.getAttribute("href") === `#${currentId}`) {
+                    link.classList.add("text-amber-300", "bg-amber-500/15");
+                }
+            });
+        });
+
+        window.addEventListener("DOMContentLoaded", () => {
+            document.getElementById("current-year").textContent = new Date().getFullYear();
+            typeRoleLoop();
+            renderReflections("all");
+        });
+    </script>
+</body>
+</html>
